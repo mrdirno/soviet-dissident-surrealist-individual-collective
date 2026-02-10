@@ -1,0 +1,72 @@
+{
+  "book_id": "soviet-dissident-surrealist-individual-collective",
+  "title": "The Pause of the Great Heart",
+  "tagline": "In a world where doorknobs are confiscated and silence is a crime, one man must map the surreal geometry of a soul under collective siege.",
+  "target_words": 67672,
+  "actual_words": 67672,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Erosion of Private Self",
+    "Surveillance as a Bureaucratic Ritual",
+    "The Haunting of Communal Spaces",
+    "Finding Agency in Absence"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Brass Orb's Absence",
+      "words": 6152
+    },
+    {
+      "ch": 2,
+      "title": "A Symphony of Regimented Scratches",
+      "words": 6152
+    },
+    {
+      "ch": 3,
+      "title": "The Complication in Leather",
+      "words": 6152
+    },
+    {
+      "ch": 4,
+      "title": "The Manufactured Quiet",
+      "words": 6152
+    },
+    {
+      "ch": 5,
+      "title": "Counting the Tiles",
+      "words": 6152
+    },
+    {
+      "ch": 6,
+      "title": "A Conduit of Discarded Humors",
+      "words": 6152
+    },
+    {
+      "ch": 7,
+      "title": "The Van of Pressed Flowers",
+      "words": 6152
+    },
+    {
+      "ch": 8,
+      "title": "The Pause of the Great Heart",
+      "words": 6152
+    },
+    {
+      "ch": 9,
+      "title": "Gradients of Control",
+      "words": 6152
+    },
+    {
+      "ch": 10,
+      "title": "The New Lock's Statement",
+      "words": 6152
+    },
+    {
+      "ch": 11,
+      "title": "The Language of the Pump House",
+      "words": 6152
+    }
+  ]
+}
